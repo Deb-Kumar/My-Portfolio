@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 7146 >>
+stream
+BT /F2 18 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 795.00 Tm (DEBKUMAR PAYRA \(DEV KUMAR\)) Tj ET
+BT /F1 9.5 Tf 0.240 0.300 0.380 rg 1 0 0 1 46.00 777.00 Tm (Master of Computer Applications \(MCA\) | Brainware University | Barasat, Kolkata, India) Tj ET
+BT /F1 9 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 763.00 Tm (Email: debkumarpayra32@gmail.com  |  GitHub: https://github.com/Deb-Kumar  |  Status: Open to Opportunities) Tj ET
+1.1 w 0.050 0.550 0.780 RG 46 753.00 m 549.28 753.00 l S
+BT /F2 10.5 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 733.00 Tm (PROFILE SUMMARY) Tj ET
+0.6 w 0.780 0.840 0.900 RG 46 728.00 m 549.28 728.00 l S
+BT /F1 9.5 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 715.00 Tm (MCA Candidate at Brainware University engineering leakage-free machine learning pipelines, explainable) Tj ET
+BT /F1 9.5 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 701.50 Tm (medical & security AI, and full-stack web & Android applications. Builds software around empirical) Tj ET
+BT /F1 9.5 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 688.00 Tm (correctness and clean system boundaries - auditing raw datasets before a single model trains,) Tj ET
+BT /F1 9.5 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 674.50 Tm (decoupling FastAPI & Node microservices from React/Compose interfaces, and verifying behavior with) Tj ET
+BT /F1 9.5 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 661.00 Tm (automated pytest, vitest, and integration suites.) Tj ET
+BT /F2 8.8 Tf 0.060 0.150 0.280 rg 1 0 0 1 46.00 643.50 Tm (Highlights: 8+ Systems Built \(AI, Web & Android\) | 97.05% Attack Recall \(NETGUARD UNSW-NB15\) | 0.9578 ROC-AUC) Tj ET
+BT /F2 8.8 Tf 0.060 0.150 0.280 rg 1 0 0 1 46.00 631.00 Tm (\(CardioAI CatBoost XAI\) | 100% Verified Suites \(Pytest, Gradle, Oxlint\)) Tj ET
+BT /F2 10.5 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 612.50 Tm (TECHNICAL STACK) Tj ET
+0.6 w 0.780 0.840 0.900 RG 46 607.50 m 549.28 607.50 l S
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 594.50 Tm (AI / ML & Data: Python, PyTorch, Scikit-Learn, XGBoost / CatBoost, Grad-CAM / SHAP / LIME, Pandas / NumPy /) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 581.50 Tm (OpenCV) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 568.50 Tm (Frontend & Mobile: React 18 / 19, TypeScript, Vite, Tailwind CSS / CSS3, Kotlin / Jetpack Compose, React) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 555.50 Tm (Native / Expo) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 542.50 Tm (Backend & Databases: FastAPI, Node.js / Express, Streamlit, SQLite / PostgreSQL, MongoDB / Firestore,) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 529.50 Tm (Firebase / Supabase) Tj ET
+BT /F1 9.2 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 516.50 Tm (Testing & DevOps: Pytest / JUnit / Vitest, Docker / Nginx, Git / Oxlint) Tj ET
+BT /F2 10.5 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 497.50 Tm (FEATURED ENGINEERING PROJECTS) Tj ET
+0.6 w 0.780 0.840 0.900 RG 46 492.50 m 549.28 492.50 l S
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 479.50 Tm (Breast-Cancer-GenAI Benchmark) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 467.00 Tm (3,568 Cases Audited | 0.7662 Test ROC-AUC | 10/10 Integrity Checks) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 455.00 Tm (Engineered an 8-stage forensic dataset audit resolving 3,568 CBIS-DDSM case records across 10,237 JPEGs and) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 442.80 Tm (isolating 320 binary ROI masks before training an ImageNet-pretrained DenseNet-121 baseline with) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 430.60 Tm (participant-grouped 70/15/15 splits \(0 overlaps\) and Grad-CAM shortcut diagnostics.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 418.40 Tm (Stack: PyTorch, DenseNet-121, Grad-CAM, Python 3.14, AMP fp16, Pytest) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 401.90 Tm (NETGUARD AI) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 389.40 Tm (97.05% Attack Recall | 0.9837 ROC-AUC | 50/50 Pytest Passed) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 377.40 Tm (Leakage-free Scikit-Learn binary and 10-class threat classifier trained on UNSW-NB15 flow records with 5-fold) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 365.20 Tm (stratified CV, ColumnTransformer train-only imputation, path-confined .joblib inference, SQLite audit) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 353.00 Tm (persistence, and a 16-page dark-navy Streamlit SOC dashboard.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 340.80 Tm (Stack: Python, Scikit-Learn, Streamlit, UNSW-NB15, SQLite, Pytest) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 324.30 Tm (EC-CIRS Intelligence Platform \(github.com/Deb-Kumar/EC-CIRS\)) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 311.80 Tm (0.7629 Conversion AUC | <5ms KNN Latency | 19 REST Endpoints) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 299.80 Tm (Full-stack SaaS analytics platform uniting 4 leakage-audited Scikit-Learn models with a 19-endpoint FastAPI) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 287.60 Tm (backend and React 18 dashboard over 25,000 customer sessions, eliminating post-checkout leakage and serving) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 275.40 Tm (sub-5ms KNN cosine recommendations across 899 catalog items.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 263.20 Tm (Stack: FastAPI, React 18, Vite, Scikit-Learn, SQLAlchemy, SQLite) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 246.70 Tm (QuizMaster AI \(github.com/Deb-Kumar/QuizMaster | quizmaster-dd2f8.web.app/verify/\)) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 234.20 Tm (63/63 Tests Passed | 4K ZXing Certificates | Live Firebase Portal) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 222.20 Tm (Native Kotlin & Jetpack Compose Android quiz app paired with AI-assisted question generation, batch) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 210.00 Tm (enrollment, offline active-exam recovery, 300 DPI A4 & 4K bitmap certificates with embedded ZXing QR codes,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 197.80 Tm (and a live Firebase Hosting cryptographic verification portal.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 185.60 Tm (Stack: Kotlin, Jetpack Compose, Material 3, Firebase, Firestore, ZXing) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 169.10 Tm (CardioAI Risk Engine) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 156.60 Tm (0.9578 CatBoost AUC | 7 Benchmarked Models | SHAP + LIME XAI) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 144.60 Tm (Healthcare AI platform benchmarking 7 ML classifiers on UCI Cleveland clinical records alongside interactive) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 132.40 Tm (SHAP/LIME interpretability, AHA/ACC recommendations, JWT role authentication, and Dockerized React 19 +) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 120.20 Tm (FastAPI + Nginx delivery.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 108.00 Tm (Stack: FastAPI, React 19, TypeScript, CatBoost, SHAP / LIME, Docker) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3718 >>
+stream
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 795.00 Tm (ExpenseX Finance Suite) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 782.50 Tm (Multi-Currency Ledger | PDF & Excel Export | OAuth Re-Auth Guard) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 770.50 Tm (Full-stack personal finance tracker featuring multi-currency conversions \(INR/USD/EUR/GBP/JPY\), dynamic) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 758.30 Tm (monthly budget threshold alerts, Recharts dashboards, OAuth/JWT re-authentication guards, OTP email) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 746.10 Tm (verification, and 1-click PDF & Excel statements.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 733.90 Tm (Stack: React 18, Tailwind CSS, Node.js, Express, MongoDB, Recharts) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 717.40 Tm (Hospital Connected System) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 704.90 Tm (1 Shared REST API | 2 Live Clients | 4 RBAC Clinical Roles) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 692.90 Tm (Synchronized healthcare appointment platform where native Android patients and React web clinicians share a) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 680.70 Tm (single Express + MongoDB REST contract enforcing identical JWT bearer authentication and 4-tier RBAC \(PATIENT,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 668.50 Tm (DOCTOR, RECEPTIONIST, ADMIN\).) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 656.30 Tm (Stack: Node.js, Express, MongoDB, React, Android SDK, JWT) Tj ET
+BT /F2 9.8 Tf 0.050 0.090 0.160 rg 1 0 0 1 46.00 639.80 Tm (Finvero Cross-Platform) Tj ET
+BT /F2 8.3 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 627.30 Tm (iOS, Android & Web | Expo SDK 57 | Integration Tested) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 615.30 Tm (Cross-platform Android, iOS, and Web personal finance application built with Expo 57, React Native,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 603.10 Tm (TypeScript, and Supabase Auth/Database, verified by automated financial and storage integration scripts.) Tj ET
+BT /F1 8.3 Tf 0.350 0.420 0.520 rg 1 0 0 1 46.00 590.90 Tm (Stack: React Native, Expo, TypeScript, Supabase, React Navigation) Tj ET
+BT /F2 10.5 Tf 0.010 0.410 0.630 rg 1 0 0 1 46.00 568.40 Tm (EDUCATION & VERIFICATION RECORD) Tj ET
+0.6 w 0.780 0.840 0.900 RG 46 563.40 m 549.28 563.40 l S
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 550.40 Tm (Master of Computer Applications \(MCA\) | Brainware University \(Dept. of Computational Sciences\) | 2025 - 2026:) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 537.90 Tm (Specializing in Artificial Intelligence, Machine Learning, Data Security, and Full-Stack Software Engineering) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 525.40 Tm (in Barasat, Kolkata.) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 509.90 Tm (Empirical & Automated Verification Practice \(VERIFIED QA\): Maintains 10/10 dataset leakage audit gates) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 497.40 Tm (\(CBIS-DDSM\), 50/50 pytest threat-detection checks \(NETGUARD AI\), and 63/63 mobile/security rule checks) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 484.90 Tm (\(QuizMaster\).) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 469.40 Tm (Firebase Edge Hosting & Cloud Systems \(DEPLOYED WEB\): Ships HTTPS-backed verification portals) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 456.90 Tm (\(quizmaster-dd2f8.web.app\), QR cryptographic validation, and REST microservices ready for cross-platform) Tj ET
+BT /F1 9 Tf 0.220 0.270 0.350 rg 1 0 0 1 46.00 444.40 Tm (clients.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000007518 00000 n 
+0000007660 00000 n 
+0000011430 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11572
+%%EOF

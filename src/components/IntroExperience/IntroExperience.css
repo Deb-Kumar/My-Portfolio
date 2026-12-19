@@ -1,0 +1,21 @@
+/* ===================================================
+   INTRO EXPERIENCE OVERLAY
+   =================================================== */
+
+.intro-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  background-color: #000000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+/* Transparent container only during Stage 3 exit so the upward curtain wipe reveals the portfolio underneath */
+.intro-container.stage-revealExit {
+  background-color: transparent;
+}

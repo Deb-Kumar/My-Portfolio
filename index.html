@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#04060a" />
+    <meta name="description" content="Portfolio of Dev Kumar (Debkumar Payra) — AI & ML Engineer and Full-Stack Developer building leakage-free machine learning systems, generative AI benchmarks, and scalable web & mobile software." />
+    <meta property="og:title" content="Dev Kumar | AI &amp; Full-Stack Portfolio" />
+    <meta property="og:description" content="AI &amp; ML Engineer and Full-Stack Developer engineering leakage-free ML pipelines, explainable AI, and scalable React, FastAPI &amp; Kotlin systems." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Dev Kumar | AI &amp; Full-Stack Portfolio</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('dk_portfolio_theme');
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          }
+          var root = document.documentElement;
+          root.dataset.theme = t;
+          if (t === 'dark') root.classList.add('dark');
+          root.style.colorScheme = t;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', t === 'dark' ? '#04060a' : '#f3f5f4');
+        } catch (e) {}
+      })();
+    </script>
+    <!-- Instant surface baseline matching intro / saved theme before CSS hydrates -->
+    <style>html,body,#root{background:#000;margin:0;padding:0;min-height:100vh;min-height:100dvh}html[data-theme="light"] body,html[data-theme="light"] #root{background:#f3f5f4}</style>
+    <!-- Google Fonts: Montserrat (hero display), Sora (headings), Inter & Plus Jakarta Sans (UI & body), JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
